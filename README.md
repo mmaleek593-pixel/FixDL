@@ -1,3 +1,4 @@
+![FixDL UI](assets/Screenshot%202026-12-31%20061518.png)
 # FixDL — Resilient Liquid Glass Download Manager
 
 FixDL is a cross-platform Python desktop download manager built with **PySide6**, **urllib3**, and **SQLite**, featuring a Dark Liquid / Frosted Glassmorphic interface and an adaptive HTTP Range download engine designed to handle rate-limiting, stalls, expired links, and edge-case servers reliably.
