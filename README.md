@@ -22,6 +22,8 @@ source .venv/bin/activate
 pip install -r requirements.txt
 python main.py
 ```
+## NOTE
+Its for windows only (just now)
 
 ## Running Automated Tests
 
